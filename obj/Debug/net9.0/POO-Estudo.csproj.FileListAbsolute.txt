@@ -1,0 +1,15 @@
+D:\ProjetosGit\POO-Estudo\bin\Debug\net9.0\POO-Estudo.exe
+D:\ProjetosGit\POO-Estudo\bin\Debug\net9.0\POO-Estudo.deps.json
+D:\ProjetosGit\POO-Estudo\bin\Debug\net9.0\POO-Estudo.runtimeconfig.json
+D:\ProjetosGit\POO-Estudo\bin\Debug\net9.0\POO-Estudo.dll
+D:\ProjetosGit\POO-Estudo\bin\Debug\net9.0\POO-Estudo.pdb
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\POO-Estudo.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\POO-Estudo.AssemblyInfoInputs.cache
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\POO-Estudo.AssemblyInfo.cs
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\POO-Estudo.csproj.CoreCompileInputs.cache
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\POO-Estudo.sourcelink.json
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\POO-Estudo.dll
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\refint\POO-Estudo.dll
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\POO-Estudo.pdb
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\POO-Estudo.genruntimeconfig.cache
+D:\ProjetosGit\POO-Estudo\obj\Debug\net9.0\ref\POO-Estudo.dll

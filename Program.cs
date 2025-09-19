@@ -1,9 +1,12 @@
 ﻿namespace POO_Estudo;
+using POO_Estudo.Models;
 
 class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Pessoa p1 = new Pessoa("José", 38);
+
+        p1.Apresentar();
     }
 }
