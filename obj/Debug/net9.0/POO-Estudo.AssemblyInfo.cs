@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("POO-Estudo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+acca21e77d79e9ebde6b557aae0cdc776b0f04a4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a452faa2bfcbdc441ab5938d942b2051e76009e")]
 [assembly: System.Reflection.AssemblyProductAttribute("POO-Estudo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("POO-Estudo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
